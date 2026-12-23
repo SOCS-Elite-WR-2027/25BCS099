@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [08ed1bf] - 2026-12-23 13:08:18 IST
+
+- **Progression**: `2853b65` --> `046e62b` --> `08ed1bf`
+- **Old Commit Hash**: `2853b65` (changelog commit: `046e62b`)
+- **New Commit Hash**: `08ed1bf`
+- **Timestamp (IST)**: `2026-12-23 13:08:18 IST`
+- **Commit Message**: `docs(readme): document repository structure and workflow`
+
+### Progression Summary
+Expanded README.md with repository overview, current setup status, folder structure, and Flutter commands.
+Documented the two-commit progression workflow, OpenCode wiring, and Windows keylogger setup commands.
+Kept documentation accurate to the current template state without inventing unbuilt app details.
+
+### Keylogger Report
+The newest log file in setup/keylogger/Windows/logs/ is 2026-12-21__15-02-54.log (1,572 bytes, last updated 2026-12-21 15:35:12).
+No keylogger process is currently running, so no new session log was recorded for this README commit.
+Unstaged the accidental Common-Template gitlink before committing only README.md.
+
+---
+
 ## [2853b65] - 2026-12-22 10:28:02 IST
 
 - **Progression**: `4caf478` --> `2853b65`
