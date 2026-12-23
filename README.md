@@ -1,10 +1,26 @@
-# 25BCS099
+# RemindMeThere (`25BCS099`)
 
 Student repository — **Saran R** (`25BCS099`).
 
-This repository is set up for building a cross-platform **Flutter** mobile application (Android & Web) using the `Common-Template` project structure, progression changelog workflow, and Windows development utilities.
+## About the App
 
-> **Status:** Project template and repository workflow are configured on `main`. The Flutter application itself has not yet been scaffolded inside `Source-Code/`. Once the app is created, update this README with the app name, problem statement, features, and screenshots.
+**RemindMeThere** is a cross-platform **Flutter** (Android & Web) location-based reminder application.
+
+### Problem Description & Solution
+
+A location-based reminder app that triggers tasks when the user arrives at or leaves a place — for example, *"buy milk when near the supermarket"* or *"return the library book when leaving college"*. It uses geofencing designed for low battery impact and supports shared reminders.
+
+### Application Outcome / Use
+
+Users never forget place-based tasks because reminders trigger automatically on arrival or departure. Low-battery geofencing and shared reminders make the app well suited for family coordination and shared errands.
+
+### Key Capabilities (Planned)
+
+- **Arrival & departure triggers** — trigger reminders when entering or leaving a saved place.
+- **Low-battery geofencing** — efficient background location monitoring with minimal battery impact.
+- **Shared reminders** — collaborate on place-based tasks for family and shared errands.
+
+> **Status:** Project template and repository workflow are configured on `main`. The **RemindMeThere** Flutter app has not yet been scaffolded inside `Source-Code/`. Once implemented, add screenshots (`assets/screenshots/`), setup/permissions notes, and build outputs below.
 
 ---
 
