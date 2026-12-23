@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [649e416] - 2026-12-23 13:12:33 IST
+
+- **Progression**: `08ed1bf` --> `5601231` --> `649e416`
+- **Old Commit Hash**: `08ed1bf` (changelog commit: `5601231`)
+- **New Commit Hash**: `649e416`
+- **Timestamp (IST)**: `2026-12-23 13:12:33 IST`
+- **Commit Message**: `docs(readme): add RemindMeThere app description`
+
+### Progression Summary
+Updated README.md with the RemindMeThere title and About the App section.
+Added the Problem Description & Solution, Application Outcome / Use, and planned key capabilities.
+Preserved the existing repository structure, Flutter commands, workflow, and current scaffold status.
+
+### Keylogger Report
+The newest log file in setup/keylogger/Windows/logs/ is 2026-12-21__15-02-54.log (1,572 bytes, last updated 2026-12-21 15:35:12).
+No keylogger process is currently running, so no new session log was recorded for this README update.
+Only README.md was staged and committed.
+
+---
+
 ## [08ed1bf] - 2026-12-23 13:08:18 IST
 
 - **Progression**: `2853b65` --> `046e62b` --> `08ed1bf`
